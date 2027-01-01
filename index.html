@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8">
 <title>Andrea, parti</title>
-<meta name="claude:search" content="Sito scherzoso ma con fonti vere che spiega perché scaldare una Fiesta ST da ferma per cinque minuti non serve. Contiene un modello 3D dell'auto da ruotare, un motore tre cilindri animato con scarico, tre filmati, un calcolatore di costi, prove vere e prove inventate etichettate. Lime, verde scuro e rosso, con auto nera.">
+<meta name="claude:search" content="Sito scherzoso ma con fonti vere che spiega perché scaldare una Fiesta ST da ferma per cinque minuti non serve. Contiene un modello 3D dell'auto da ruotare, un motore tre cilindri animato con scarico, tre filmati, un calcolatore di costi e le prove con fonte. Lime, verde scuro e rosso, con auto nera.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c3327'/%3E%3Cpath d='M4 20l3-1 4-7h9l5 6 4 1v4H4z' fill='%239be11d'/%3E%3Ccircle cx='10' cy='23' r='3'/%3E%3Ccircle cx='23' cy='23' r='3'/%3E%3C/svg%3E">
 <meta property="og:title" content="Andrea, parti.">
 <meta property="og:description" content="Scaldare la Fiesta ST da ferma per 5 minuti non serve. Ci sono le prove.">
@@ -47,12 +47,6 @@ video{width:100%;aspect-ratio:16/9;background:#000;display:block;border-radius:8
 .tot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:20px}.tot b{display:block;font:800 clamp(40px,5vw,62px)/1 "Saira Condensed",sans-serif}
 /* prove */
 .fonti{margin-top:28px}.fonti blockquote{margin:0;padding:24px 0;border-top:2px solid #ffffff40;display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 40px}.fonti q{font:600 clamp(23px,2.6vw,32px)/1.15 "Saira Condensed",sans-serif;quotes:"«" "»"}.fonti p{margin-top:8px}
-#inventate{background:#16523f}.fogli{columns:3 300px;column-gap:28px;margin-top:36px}
-.foglio{position:relative;break-inside:avoid;background:#fbfbf4;color:var(--nero);padding:26px 22px 24px;margin:0 0 32px;box-shadow:0 10px 0 #0003}.foglio:nth-child(odd){transform:rotate(-1deg)}.foglio:nth-child(even){transform:rotate(1.1deg)}
-.timbro{display:inline-block;color:var(--rosso);border:3px solid;border-radius:5px;font:800 19px/1 "Saira Condensed",sans-serif;padding:5px 9px;transform:rotate(-4deg);margin-bottom:14px}
-.foglio p{font-size:16px}.foglio svg{width:100%;height:auto;margin-top:12px;display:block}
-.chat p{background:#e1ebd6;border-radius:12px 12px 12px 2px;padding:8px 12px;margin:8px 36px 0 0}.chat p:nth-of-type(even){background:var(--lime);border-radius:12px 12px 2px 12px;margin:8px 0 0 36px}
-.foglio .barra i{height:36px;font-size:20px;min-width:48px}
 #ragione{background:var(--fondo)}#ragione h3{color:var(--lime)}
 #resa{background:var(--rosso);color:#fff;text-align:center}#resa p{margin-inline:auto;font-size:20px}#resa .row{justify-content:center}#resa button{border-color:#fff}#resa .go{background:#fff;color:var(--nero)}
 footer{padding:28px max(5vw,16px);background:var(--fondo);font-size:14.5px}
@@ -81,21 +75,12 @@ footer{padding:28px max(5vw,16px);background:var(--fondo);font-size:14.5px}
 <div><h3>In un anno, da ferma</h3><div class="tot"><div><b id="tO"></b>ore a fissare il cruscotto</div><div><b id="tL"></b>litri di benzina</div><div><b id="tE"></b>euro</div><div><b id="tC"></b>kg di CO₂</div></div>
 <p class="nota">Ipotesi: 1,1 l/h al minimo (0,3 galloni/h, Argonne); 3 l/h in marcia a 30 km/h di media; 32 MJ/l; 35% del calore al motore; 98 kJ/°C fra metallo, acqua e olio; nessuna dispersione; 2,31 kg di CO₂ al litro. È una stima, non una misura su questa Fiesta.</p></div></div></div></section>
 
-<section class="band" id="vere"><div class="in"><h2>Le prove vere</h2><div class="fonti">
+<section class="band" id="vere"><div class="in"><h2>Le prove</h2><div class="fonti">
 <blockquote><h3>Ford</h3><div><q lang="en">Today’s engines don’t need to be warmed up. […] Start the car and immediately drive away.</q><p>I motori di oggi non vanno scaldati: avvia e parti subito. Sempre Ford: mai più di 30 secondi al minimo. Raccolto da <a href="https://info.ornl.gov/sites/publications/files/Pub61263.pdf">Oak Ridge National Laboratory, 2016</a>.</p></div></blockquote>
 <blockquote><h3>BMW</h3><div><q lang="en">This is the fastest way for the cold engine to reach its operating temperature.</q><p>«This» è partire subito a regime moderato, senza scaldare il motore da fermi. Manuali 2008 e 2010, <a href="https://info.ornl.gov/sites/publications/files/Pub61263.pdf">stesso rapporto</a>.</p></div></blockquote>
 <blockquote><h3>Mercedes-Benz</h3><div><q lang="en">Do not warm up the engine with the vehicle stationary.</q><p>Non scaldare il motore a veicolo fermo. Manuale di manutenzione 2011, <a href="https://info.ornl.gov/sites/publications/files/Pub61263.pdf">stesso rapporto</a>.</p></div></blockquote>
 <blockquote><h3>Argonne National Laboratory</h3><div><q lang="en">You don’t need to idle to warm up your car.</q><p>Hanno misurato anche una Ford Focus: il catalizzatore si scalda molto prima in marcia che al minimo. <a href="https://afdc.energy.gov/files/pdfs/argonne_idling_handout.pdf">Leggi lo studio</a> (risultati preliminari).</p></div></blockquote>
 <blockquote><h3>Codice della strada</h3><div><q>Durante la sosta, il veicolo deve avere il motore spento.</q><p>Articolo 157, comma 2. La sanzione va da 42 a 173 euro. Quella da 223 a 444 euro riguarda il motore acceso per il climatizzatore. <a href="https://www.brocardi.it/codice-della-strada/titolo-v/art157.html">Leggi l'articolo</a>.</p></div></blockquote>
-</div></div></section>
-
-<section class="band" id="inventate"><div class="in"><h2>Le prove inventate</h2><p>Nessun istituto qui sotto esiste. I risultati però sono molto convincenti.</p><div class="fogli">
-<article class="foglio"><span class="timbro">Prova inventata</span><h3>Istituto Pistoni Impazienti</h3><p>Abbiamo intervistato 3 pistoni su 3. Domanda: «Cosa vorresti fare stamattina?»</p><div class="barra"><span>Andare da qualche parte</span><i class="c" style="width:100%">100%</i></div><div class="barra"><span>Su e giù sul posto</span><i style="width:0">0%</i></div><p>Il volano non ha risposto: gli girava la testa.</p></article>
-<article class="foglio"><span class="timbro">Prova inventata</span><h3>Termocamera sui vicini</h3><p>Ore 6:40, sotto la finestra della camera da letto.</p><svg viewBox="0 0 300 190" role="img" aria-label="In cinque minuti il vicino passa da 36 a 95 gradi, il motore da 5 a 15"><path d="M30 10V160H290" fill="none" stroke="#0b1410" stroke-width="2"/><path d="M30 105C120 102 170 80 280 20" fill="none" stroke="#e3122c" stroke-width="6"/><path d="M30 153L280 137" fill="none" stroke="#2257ff" stroke-width="6"/><g font-family="Saira,sans-serif" font-size="14" font-weight="600" fill="#0b1410"><text x="120" y="48">Vicino, 95 °C</text><text x="150" y="128">Motore, 15 °C</text><text x="30" y="180">0 min</text><text x="250" y="180">5 min</text></g></svg></article>
-<article class="foglio chat"><span class="timbro">Prova inventata</span><h3>Intercettazione nel vano motore</h3><p>Turbo: siamo partiti?</p><p>Catalizzatore: no, stiamo «scaldando»</p><p>Turbo: ma io sono una turbina, devo girare</p><p>Catalizzatore: dillo ad Andrea</p><p>Turbo: 200 cavalli per stare in cortile</p></article>
-<article class="foglio"><span class="timbro">Prova inventata</span><h3>Studio in doppio cieco</h3><p>Due Fiesta ST bendate. Una scaldata 5 minuti, l'altra no. Nessuna delle due ha visto differenze.</p></article>
-<article class="foglio"><span class="timbro">Prova inventata</span><h3>Perizia del nonno</h3><p>«Ai miei tempi la macchina si scaldava eccome. Aveva il carburatore, l'aria da tirare e il mangianastri. La tua ha l'iniezione e parcheggia quasi da sola. Vai.»</p></article>
-<article class="foglio"><span class="timbro">Prova inventata</span><h3>Test della pizza</h3><p>Una margherita sul sedile, cinque minuti.</p><div class="barra"><span>Auto ferma: metri verso casa</span><i style="width:0">0</i></div><div class="barra"><span>Auto in marcia: metri verso casa</span><i class="c" style="width:100%">2.500</i></div><p>La mozzarella ha chiesto l'affidamento a un altro conducente.</p></article>
 </div></div></section>
 
 <section class="band" id="ragione"><div class="in"><h2>Dove Andrea ha ragione</h2><div class="due">
@@ -104,9 +89,9 @@ footer{padding:28px max(5vw,16px);background:var(--fondo);font-size:14.5px}
 <div><h3>Vetri ghiacciati</h3><p>Prima di partire devi vederci. È sicurezza, non meccanica: raschietto e telo fanno prima del motore al minimo.</p></div>
 <div><h3>Gelo estremo o auto d'epoca</h3><p>Con il carburatore o a temperature polari scaldare ha un senso. Una Fiesta ST a iniezione, in Italia, non è nessuno dei due casi.</p></div></div></div></section>
 
-<section class="band" id="resa"><div class="in"><h2 id="rT">Andrea, a te la parola</h2><p id="rP">Hai letto Ford, BMW, Mercedes e tre pistoni.</p><div class="row"><button class="go" id="rSi">Ok, domani parto subito</button><button id="rNo">No, la scaldo ancora</button></div></div></section>
+<section class="band" id="resa"><div class="in"><h2 id="rT">Andrea, a te la parola</h2><p id="rP">Hai letto Ford, BMW e Mercedes.</p><div class="row"><button class="go" id="rSi">Ok, domani parto subito</button><button id="rNo">No, la scaldo ancora</button></div></div></section>
 </main>
-<footer><div class="in">Scherzo fra amici, non affiliato a Ford. Il modello dell'auto è stato disegnato in CAD e non è un file ufficiale. Le prove vere hanno la fonte, quelle inventate hanno il timbro.</div></footer>
+<footer><div class="in">Scherzo fra amici, non affiliato a Ford. Il modello dell'auto è stato disegnato in CAD e non è un file ufficiale.</div></footer>
 
 <script>{
 const $=i=>document.getElementById(i),n=(v,d=0)=>v.toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});
@@ -118,7 +103,7 @@ $('oMin').textContent=m;$('oGio').textContent=g;$('oPre').textContent=n(p,2);$('
 $('tO').textContent=n(m*g/60);$('tL').textContent=n(l);$('tE').textContent=n(l*p);$('tC').textContent=n(l*2.31)};
 for(const i of['cMin','cGio','cPre'])$(i).addEventListener('input',conti);conti();
 let no=0;const mem=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch{}};
-const resa=()=>{$('rT').textContent='Verbale di resa firmato';$('rP').textContent='I tre pistoni ringraziano. Il vicino anche.';$('rSi').hidden=true;$('rNo').textContent='Ci ho ripensato'};
+const resa=()=>{$('rT').textContent='Verbale di resa firmato';$('rP').textContent='Il motore ringrazia. Il vicino anche.';$('rSi').hidden=true;$('rNo').textContent='Ci ho ripensato'};
 const torna=()=>{$('rT').textContent='Andrea, a te la parola';$('rSi').hidden=false;$('rNo').textContent='No, la scaldo ancora'};
 $('rSi').onclick=()=>{mem('resa','1');resa()};
 $('rNo').onclick=()=>{if($('rSi').hidden){mem('resa','');torna();$('rP').textContent='Il verbale è stato stracciato.';return}no++;$('rP').textContent=`Altri ${no*5} minuti in cortile. Sei a ${n(no*5*1.1/60,2)} litri e zero chilometri.`};
